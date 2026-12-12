@@ -1,0 +1,3 @@
+﻿Confsequence 解析 Compose、dotenv、Dockerfile 與 Python 等組態來源，追蹤有效值、來源及 Git 變更影響，找出成本最小的規則反例，並驗證修復。289項參考語義測試及144項求解對照一致；15個公開專案的同批回歸驗證中，誤報由75降為0。
+
+Confsequence traces effective configuration values and Git changes, finds cost-minimal counterexamples, and verifies repairs. It passes 289 reference tests and 144 solver comparisons. Regression on the same 15 public projects reduced reported false positives from 75 to zero.
